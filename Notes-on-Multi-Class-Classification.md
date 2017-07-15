@@ -12,3 +12,21 @@ _disadvantage:_
 
 3. Error Correcting Output Code
     * computation time depends on how we choose our minimum Hamming distance, suppose we choose 
+
+
+**What tests have we done? **
+ONE VS ALL
+(1 for the one we want, -1 otherwise)
+
+just using a linear classifier: results
+
+using a linear classifier with closest center when unsure, results
+
+same for gaussian kernel
+
+ECOC
+
+now also using a linear classifier
+(adding in closest center?)
+
+now gaussian kernel
